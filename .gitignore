@@ -1,0 +1,30 @@
+# Datasets
+data/
+*.csv
+*.fits
+*.fit
+*.parquet
+
+# Machine learning outputs
+models/
+*.joblib
+*.pkl
+*.pickle
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+*.pem
+*.key
+
+# Temporary files
+*.log
+.DS_Store
