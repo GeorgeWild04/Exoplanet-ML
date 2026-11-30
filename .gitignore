@@ -28,3 +28,6 @@ venv/
 # Temporary files
 *.log
 .DS_Store
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
