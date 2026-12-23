@@ -51,6 +51,7 @@ The investigation focuses on three classification outcomes: confirmed planets, p
 
 ### **Repository Structure**
 
+```text
 Exoplanet-ML/
 │
 ├── README.md
@@ -77,15 +78,13 @@ Exoplanet-ML/
         ├── 02_data_exploration.ipynb
         ├── 03_data_exploration.ipynb
         └── q2_grid_search_results.csv
-        
+``` 
 
 ### **Dataset**
 
-The investigation uses the NASA Exoplanet Archive's cumulative Kepler Objects of Interest (KOI) catalogue.
+The investigation uses the NASA Exoplanet Archive's cumulative Kepler Objects of Interest (KOI) catalogue. The dataset contains observational measurements and associated disposition labels for Kepler targets, allowing supervised classification into confirmed planets, planetary candidates and false positives.
 
-The dataset contains observational measurements and associated disposition labels for Kepler targets, allowing supervised classification into confirmed planets, planetary candidates and false positives.
-
-Source:
+Source: https://exoplanetarchive.ipac.caltech.edu/
 
 
 ### **Software and dependencies**
