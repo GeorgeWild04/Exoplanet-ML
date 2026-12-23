@@ -11,7 +11,15 @@ However, not every detected signal corresponds to a real exoplanet. Some observa
 
 Distinguishing between these categories is an important part of the exoplanet discovery process. With large catalogues containing thousands of observations and numerous properties, Machine Learning (ML) offers a potential way to identify patterns that help differentiate between genuine planets and false-positive detections.
 
-In this investigation, different ML algorithms are applied to observational data from NASA's Kepler mission to explore how effectively these classifications can be made. Notebook 1 will focus on traditional ML techniques, while notebook 2 will pivot towards a neural network approach. Notebook 3 will then examine how choices about the data then impact the predictive performance of the neural network. Notebook 1 code will be more comprehensive to easier demonstrate all the functions and processes; the other two notebooks will borrow functions from the functions.py file for ease of reading.
+This investigation applies several machine-learning approaches to observational data from NASA's Kepler mission, exploring how effectively confirmed planets, planetary candidates and false positives can be distinguished. The project is divided into three notebooks, each investigating a different aspect of the classification problem:
+
+* Notebook 1 – Traditional Machine Learning: Investigates supervised classification algorithms, alongside a brief exploration of unsupervised learning using K-means clustering.
+
+* Notebook 2 – Neural Networks: Applies a Multi-Layer Perceptron (MLP) neural network, investigates hyperparameter optimisation and compares its performance with the traditional models developed in Notebook 1.
+
+* Notebook 3 – Data and Feature Investigation: Examines how different choices concerning the input data and observational features influence neural-network classification performance.
+
+Reusable functions are maintained separately in functions.py to improve consistency and readability across the notebooks. Notebook 1 contains more comprehensive implementations of the underlying processes, while subsequent notebooks reuse these functions where appropriate.
 
 
 ### **Research question and objectives**
@@ -24,26 +32,72 @@ To investigate this, the project has several objectives:
 
 * Explore the Kepler Objects of Interest (KOI) catalogue and identify relevant observational features.
 
-* Prepare the dataset for supervised and unsupervised classification, addressing missing values and selecting suitable features.
+* Prepare the dataset for machine learning, addressing missing values and selecting suitable features.
 
-* Train and evaluate several classifier models.
+* Develop and evaluate traditional supervised classification algorithms, including Logistic Regression, Random Forest and Gradient Boosting.
 
 * Investigate whether incorporating different subsets of observational measurements improves classification performance.
 
-* Examine the relative importance of different feature groups and consider the computational cost of the models.
+* Apply neural-network methods and investigate the influence of their architecture and hyperparameters.
+
+* Compare traditional machine-learning algorithms with neural networks to assess their relative effectiveness.
+
+* Examine how different data and feature-selection choices affect predictive performance.
+
+* Consider classification performance alongside computational cost and model complexity.
 
 The investigation focuses on three classification outcomes: confirmed planets, planetary candidates and false positives.
 
 
-### Repository Structure
+### **Repository Structure**
 
-* `data/`: Downloaded datasets (excluded from Git).
-* `notebooks/`: Jupyter notebooks.
-* `src/`: Reusable Python functions.
-* `docs/`: Project documentation.
-* `tests/`: Code tests.
+Exoplanet-ML/
+│
+├── README.md
+├── dependencies.txt
+│
+├── data/
+│   └── raw/
+│       └── kepler_koi.csv
+│
+└── py/
+    ├── functions.py
+    │
+    ├── Q1_folder/
+    │   └── Q1_notebook.ipynb
+    │
+    ├── Q2_folder/
+    │   └── Q2_notebook.ipynb
+    │
+    ├── Q3_folder/
+    │   └── Q3_notebook.ipynb
+    │
+    └── tests/
+        ├── 01_data_exploration.ipynb
+        ├── 02_data_exploration.ipynb
+        ├── 03_data_exploration.ipynb
+        └── q2_grid_search_results.csv
+        
+
+### **Dataset**
+
+The investigation uses the NASA Exoplanet Archive's cumulative Kepler Objects of Interest (KOI) catalogue.
+
+The dataset contains observational measurements and associated disposition labels for Kepler targets, allowing supervised classification into confirmed planets, planetary candidates and false positives.
+
+Source:
 
 
-### Software
+### **Software and dependencies**
 
-Python, NumPy, Pandas, Matplotlib, SciPy and scikit-learn.
+The project is implemented in Python using the following principal libraries:
+
+* NumPy – numerical operations.
+
+* Pandas – data manipulation and analysis.
+
+* Matplotlib and Seaborn – data visualisation.
+
+* SciPy – scientific and statistical computing.
+
+* Scikit-learn – machine-learning algorithms, preprocessing and model evaluation.
