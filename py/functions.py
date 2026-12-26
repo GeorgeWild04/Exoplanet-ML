@@ -28,12 +28,16 @@ def get_data(filepath):
     return pd.read_csv(filepath)
 
 
+
+
 def get_physical_features():
     #Return the selected physical features
     return [
         "koi_period", "koi_prad", "koi_depth", "koi_duration",
         "koi_impact", "koi_teq", "koi_steff", "koi_slogg",
         "koi_srad", "koi_smass"]
+
+
 
 
 def get_feature_groups(df, physical_features):

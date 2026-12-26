@@ -17,7 +17,7 @@ This investigation applies several machine-learning approaches to observational 
 
 * Notebook 2 – Neural Networks: Applies a Multi-Layer Perceptron (MLP) neural network, investigates hyperparameter optimisation and compares its performance with the traditional models developed in Notebook 1.
 
-* Notebook 3 – Data and Feature Investigation: Examines how different choices concerning the input data and observational features influence neural-network classification performance.
+* Notebook 3 – Training Data Investigation: Examines how the quantity and class distribution of training data influence neural-network classification performance.
 
 Reusable functions are maintained separately in functions.py to improve consistency and readability across the notebooks. Notebook 1 contains more comprehensive implementations of the underlying processes, while subsequent notebooks reuse these functions where appropriate.
 
@@ -42,7 +42,7 @@ To investigate this, the project has several objectives:
 
 * Compare traditional machine-learning algorithms with neural networks to assess their relative effectiveness.
 
-* Examine how different data and feature-selection choices affect predictive performance.
+* Examine how training-set size and class balance affect predictive performance.
 
 * Consider classification performance alongside computational cost and model complexity.
 
@@ -82,21 +82,19 @@ Exoplanet-ML/
 
 ### **Dataset**
 
-The investigation uses the NASA Exoplanet Archive's cumulative Kepler Objects of Interest (KOI) catalogue. The dataset contains observational measurements and associated disposition labels for Kepler targets, allowing supervised classification into confirmed planets, planetary candidates and false positives.
+The investigation uses the NASA Exoplanet Archive's cumulative Kepler Objects of Interest (KOI) catalogue. The dataset contains observational measurements and associated disposition labels for Kepler targets, allowing supervised classification into confirmed planets, planetary candidates and false positives. The dataset is stored locally in data/raw/kepler_koi.csv. If the file is not present, the data-loading function in functions.py can retrieve it automatically.
 
 Source: https://exoplanetarchive.ipac.caltech.edu/
+Website preview of table: https://exoplanetarchive.ipac.caltech.edu/cgi-bin/TblView/nph-tblView?app=ExoTbls&config=cumulative
 
+### **Installation and usage**
 
-### **Software and dependencies**
+Clone or download the repository and navigate to its root directory.
 
-The project is implemented in Python using the following principal libraries:
+Install the required dependencies using:
 
-* NumPy – numerical operations.
+`pip install -r dependencies.txt`
 
-* Pandas – data manipulation and analysis.
+Launch Jupyter Notebook or JupyterLab and open the notebooks in py/Q1_folder/, py/Q2_folder/ or py/Q3_folder/.
 
-* Matplotlib and Seaborn – data visualisation.
-
-* SciPy – scientific and statistical computing.
-
-* Scikit-learn – machine-learning algorithms, preprocessing and model evaluation.
+The notebooks are intended to be run in order, as later investigations build on the modelling approaches and results established in earlier notebooks.
